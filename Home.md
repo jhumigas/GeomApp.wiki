@@ -56,3 +56,8 @@ The Relational model is described here :
   * y : ordinate of the point (int)
   * id_figure : id of the figure to which the figure belongs too (int)
   * num_point : Number of the point (int)
+
+Adding table :
+| Column 1 | Column 2 |
+|:---------|:---------|
+| Hello    | World    |
